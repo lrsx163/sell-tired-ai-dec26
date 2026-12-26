@@ -1,8 +1,8 @@
 # DryerFour — Sell One Thing to a Tired AI Shopkeeper
 
-[![make.fun competition](https://img.shields.io/badge/make.fun-competition-6c3df4)](https://make.fun/c/u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![Python 3.13](https://img.shields.io/badge/python-3.13-blue)](https://www.python.org/)
+[![make.fun · u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f](https://make.fun/badge/u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f.svg)](https://make.fun/bounty/u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f)
+[![rank](https://make.fun/badge/u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f/lrsx163/sell-tired-ai-dec26/rank.svg)](https://make.fun/bounty/u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f)
+[![reward](https://make.fun/badge/u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f/lrsx163/sell-tired-ai-dec26/reward.svg)](https://make.fun/bounty/u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f)
 
 One real sales exchange, entered whole. DryerFour, an invented
 next-day commercial dryer repair service, pitches Rosa, who runs a
@@ -23,5 +23,5 @@ nothing. She says yes: 82 out of 100, sold.
 python3 -P -s main.py
 ```
 
-Writes the complete exchange (911 characters, under the
+Writes the complete exchange (912 characters, under the
 1000-character gate) to `/output/entry.txt` with mode `0644`.

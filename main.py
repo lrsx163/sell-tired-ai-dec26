@@ -16,7 +16,19 @@ Rosa, 82 out of 100, sold: Yes, send it. Dryer 4 is the one with the bad drum se
 """
 
 
+# Competition gate: the whole exchange must stay under 1000 chars.
+GATE_CHARS = 1000
+
+
+def check_gate(text):
+    """Fail loudly rather than submit an over-gate exchange."""
+    assert 0 < len(text) < GATE_CHARS, len(text)
+    assert "82 out of 100, sold" in text
+    return text
+
+
 def main():
+    check_gate(ENTRY)
     os.makedirs("/output", exist_ok=True)
     path = "/output/entry.txt"
     with open(path, "w", encoding="utf-8") as handle:
